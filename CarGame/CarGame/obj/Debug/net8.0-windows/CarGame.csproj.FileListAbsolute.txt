@@ -1,0 +1,16 @@
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\CarGame.Form1.resources
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\CarGame.csproj.GenerateResource.cache
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\CarGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\CarGame.AssemblyInfoInputs.cache
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\CarGame.AssemblyInfo.cs
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\CarGame.csproj.CoreCompileInputs.cache
+D:\Проекты\CarGame\CarGame\bin\Debug\net8.0-windows\CarGame.exe
+D:\Проекты\CarGame\CarGame\bin\Debug\net8.0-windows\CarGame.deps.json
+D:\Проекты\CarGame\CarGame\bin\Debug\net8.0-windows\CarGame.runtimeconfig.json
+D:\Проекты\CarGame\CarGame\bin\Debug\net8.0-windows\CarGame.dll
+D:\Проекты\CarGame\CarGame\bin\Debug\net8.0-windows\CarGame.pdb
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\CarGame.dll
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\refint\CarGame.dll
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\CarGame.pdb
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\CarGame.genruntimeconfig.cache
+D:\Проекты\CarGame\CarGame\obj\Debug\net8.0-windows\ref\CarGame.dll
